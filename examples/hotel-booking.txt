@@ -1,0 +1,7 @@
+Hotel — appointment-booking
+
+[Hinglish]
+Bilkul Priya ji, main aapki room reservation kar deti hoon. Aapko kaun sa din aur samay theek rahega — subah ya shaam? kal shaam 7 baje par slot uplabdh hai. Confirm karne par main aapko SMS se pushti bhej dungi. Check-in ke time valid ID proof zaroor laaiye.
+
+[Hindi]
+बिल्कुल Priya जी, मैं आपकी कमरा आरक्षण कर देती हूँ। आपको कौन सा दिन और समय ठीक रहेगा — सुबह या शाम? kal shaam 7 baje पर समय उपलब्ध है। पक्का करने पर मैं आपको एसएमएस से पुष्टि भेज दूँगी। चेक-इन के समय मान्य पहचान पत्र ज़रूर लाइए।
