@@ -1,0 +1,336 @@
+{
+  "name": "Hinglish Voice Agent Scripts",
+  "version": "1.0.0",
+  "description": "Ready-to-use Hindi/Hinglish AI voice-agent call scripts for Indian small businesses.",
+  "placeholders": [
+    "business_name",
+    "customer_name",
+    "preferred_time"
+  ],
+  "script_types": [
+    "greeting",
+    "missed-call-recovery",
+    "appointment-booking",
+    "price-enquiry",
+    "follow-up",
+    "closing"
+  ],
+  "notes": [
+    "Punjabi greeting, when used, is: ਸ਼ਤ ਸ੍ਰੀ ਅਕਾਲ ਜੀ / शत श्री अकाल जी.",
+    "Say one BHK / two BHK in English numerals.",
+    "Use the word expert for a specialist.",
+    "In Devanagari, write SMS as एसएमएस."
+  ],
+  "industries": [
+    {
+      "id": "clinic",
+      "label": "Clinic",
+      "label_hindi": "क्लिनिक",
+      "scripts": {
+        "greeting": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} me aapka swagat hai. Main aapki doctor consultation me madad kar sakti hoon. Bataiye, aaj main aapke liye kya kar sakti hoon?",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} में आपका स्वागत है। मैं आपकी डॉक्टर परामर्श में मदद कर सकती हूँ। बताइए, आज मैं आपके लिए क्या कर सकती हूँ?"
+        },
+        "missed-call-recovery": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se call kar rahi hoon. Aapki call humse miss ho gayi thi, uske liye maafi chahti hoon. Kya aap doctor consultation ke baare me jaankari chahte the? Main abhi madad kar deti hoon.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से कॉल कर रही हूँ। आपकी कॉल हमसे छूट गई थी, उसके लिए माफ़ी चाहती हूँ। क्या आप डॉक्टर परामर्श के बारे में जानकारी चाहते थे? मैं अभी मदद कर देती हूँ।"
+        },
+        "appointment-booking": {
+          "hinglish": "Bilkul {customer_name} ji, main aapki appointment kar deti hoon. Aapko kaun sa din aur samay theek rahega — subah ya shaam? {preferred_time} par slot uplabdh hai. Confirm karne par main aapko SMS se pushti bhej dungi. Agar emergency hai toh turant najdeeki hospital jaiye, ye call routine booking ke liye hai.",
+          "hindi": "बिल्कुल {customer_name} जी, मैं आपकी अपॉइंटमेंट कर देती हूँ। आपको कौन सा दिन और समय ठीक रहेगा — सुबह या शाम? {preferred_time} पर समय उपलब्ध है। पक्का करने पर मैं आपको एसएमएस से पुष्टि भेज दूँगी। अगर आपात स्थिति है तो तुरंत नज़दीकी अस्पताल जाइए, यह कॉल सामान्य बुकिंग के लिए है।"
+        },
+        "price-enquiry": {
+          "hinglish": "{customer_name} ji, consultation fees aapki zaroorat par nirbhar karta hai, isliye galat daam batana theek nahi hoga. Aap mujhe apni zaroorat bata dijiye, main sahi jaankari aur agar koi offer chal raha hai toh woh bhi bata dungi. Kya main aapke liye ek chhoti si appointment kar dun taaki aap khud dekh kar faisla le saken?",
+          "hindi": "{customer_name} जी, परामर्श शुल्क आपकी ज़रूरत पर निर्भर करता है, इसलिए ग़लत दाम बताना ठीक नहीं होगा। आप मुझे अपनी ज़रूरत बता दीजिए, मैं सही जानकारी और अगर कोई ऑफ़र चल रहा है तो वह भी बता दूँगी। क्या मैं आपके लिए एक छोटी सी अपॉइंटमेंट कर दूँ ताकि आप ख़ुद देखकर फ़ैसला ले सकें?"
+        },
+        "follow-up": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se follow-up ke liye call kar rahi hoon — report ya dawai ke baare me. Kya abhi do minute baat ho sakti hai? Agar samay theek nahi hai toh bata dijiye, main aapke suvidha ke samay par dobara call kar lungi.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से फ़ॉलो-अप के लिए कॉल कर रही हूँ — रिपोर्ट या दवाई के बारे में। क्या अभी दो मिनट बात हो सकती है? अगर समय ठीक नहीं है तो बता दीजिए, मैं आपकी सुविधा के समय पर दोबारा कॉल कर लूँगी।"
+        },
+        "closing": {
+          "hinglish": "Dhanyavaad {customer_name} ji. Aapki appointment {preferred_time} ke liye pakki ho gayi hai, pushti SMS se mil jayegi. Koi aur sawaal ho toh isi number par call kar lijiye. {business_name} ki taraf se aapka din shubh ho!",
+          "hindi": "धन्यवाद {customer_name} जी। आपकी अपॉइंटमेंट {preferred_time} के लिए पक्की हो गई है, पुष्टि एसएमएस से मिल जाएगी। कोई और सवाल हो तो इसी नंबर पर कॉल कर लीजिए। {business_name} की तरफ़ से आपका दिन शुभ हो!"
+        }
+      }
+    },
+    {
+      "id": "hotel",
+      "label": "Hotel",
+      "label_hindi": "होटल",
+      "scripts": {
+        "greeting": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} me aapka swagat hai. Main aapki room booking me madad kar sakti hoon. Bataiye, aaj main aapke liye kya kar sakti hoon?",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} में आपका स्वागत है। मैं आपकी कमरा बुकिंग में मदद कर सकती हूँ। बताइए, आज मैं आपके लिए क्या कर सकती हूँ?"
+        },
+        "missed-call-recovery": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se call kar rahi hoon. Aapki call humse miss ho gayi thi, uske liye maafi chahti hoon. Kya aap room booking ke baare me jaankari chahte the? Main abhi madad kar deti hoon.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से कॉल कर रही हूँ। आपकी कॉल हमसे छूट गई थी, उसके लिए माफ़ी चाहती हूँ। क्या आप कमरा बुकिंग के बारे में जानकारी चाहते थे? मैं अभी मदद कर देती हूँ।"
+        },
+        "appointment-booking": {
+          "hinglish": "Bilkul {customer_name} ji, main aapki room reservation kar deti hoon. Aapko kaun sa din aur samay theek rahega — subah ya shaam? {preferred_time} par slot uplabdh hai. Confirm karne par main aapko SMS se pushti bhej dungi. Check-in ke time valid ID proof zaroor laaiye.",
+          "hindi": "बिल्कुल {customer_name} जी, मैं आपकी कमरा आरक्षण कर देती हूँ। आपको कौन सा दिन और समय ठीक रहेगा — सुबह या शाम? {preferred_time} पर समय उपलब्ध है। पक्का करने पर मैं आपको एसएमएस से पुष्टि भेज दूँगी। चेक-इन के समय मान्य पहचान पत्र ज़रूर लाइए।"
+        },
+        "price-enquiry": {
+          "hinglish": "{customer_name} ji, room tariff aapki zaroorat par nirbhar karta hai, isliye galat daam batana theek nahi hoga. Aap mujhe apni zaroorat bata dijiye, main sahi jaankari aur agar koi offer chal raha hai toh woh bhi bata dungi. Kya main aapke liye ek chhoti si room reservation kar dun taaki aap khud dekh kar faisla le saken?",
+          "hindi": "{customer_name} जी, कमरे का किराया आपकी ज़रूरत पर निर्भर करता है, इसलिए ग़लत दाम बताना ठीक नहीं होगा। आप मुझे अपनी ज़रूरत बता दीजिए, मैं सही जानकारी और अगर कोई ऑफ़र चल रहा है तो वह भी बता दूँगी। क्या मैं आपके लिए एक छोटी सी कमरा आरक्षण कर दूँ ताकि आप ख़ुद देखकर फ़ैसला ले सकें?"
+        },
+        "follow-up": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se follow-up ke liye call kar rahi hoon — check-in date confirm karne ke liye. Kya abhi do minute baat ho sakti hai? Agar samay theek nahi hai toh bata dijiye, main aapke suvidha ke samay par dobara call kar lungi.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से फ़ॉलो-अप के लिए कॉल कर रही हूँ — चेक-इन तारीख़ पक्की करने के लिए। क्या अभी दो मिनट बात हो सकती है? अगर समय ठीक नहीं है तो बता दीजिए, मैं आपकी सुविधा के समय पर दोबारा कॉल कर लूँगी।"
+        },
+        "closing": {
+          "hinglish": "Dhanyavaad {customer_name} ji. Aapki room reservation {preferred_time} ke liye pakki ho gayi hai, pushti SMS se mil jayegi. Koi aur sawaal ho toh isi number par call kar lijiye. {business_name} ki taraf se aapka din shubh ho!",
+          "hindi": "धन्यवाद {customer_name} जी। आपकी कमरा आरक्षण {preferred_time} के लिए पक्की हो गई है, पुष्टि एसएमएस से मिल जाएगी। कोई और सवाल हो तो इसी नंबर पर कॉल कर लीजिए। {business_name} की तरफ़ से आपका दिन शुभ हो!"
+        }
+      }
+    },
+    {
+      "id": "salon",
+      "label": "Salon",
+      "label_hindi": "सैलून",
+      "scripts": {
+        "greeting": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} me aapka swagat hai. Main aapki haircut aur grooming service me madad kar sakti hoon. Bataiye, aaj main aapke liye kya kar sakti hoon?",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} में आपका स्वागत है। मैं आपकी बाल कटाई और ग्रूमिंग सेवा में मदद कर सकती हूँ। बताइए, आज मैं आपके लिए क्या कर सकती हूँ?"
+        },
+        "missed-call-recovery": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se call kar rahi hoon. Aapki call humse miss ho gayi thi, uske liye maafi chahti hoon. Kya aap haircut aur grooming service ke baare me jaankari chahte the? Main abhi madad kar deti hoon.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से कॉल कर रही हूँ। आपकी कॉल हमसे छूट गई थी, उसके लिए माफ़ी चाहती हूँ। क्या आप बाल कटाई और ग्रूमिंग सेवा के बारे में जानकारी चाहते थे? मैं अभी मदद कर देती हूँ।"
+        },
+        "appointment-booking": {
+          "hinglish": "Bilkul {customer_name} ji, main aapki salon appointment kar deti hoon. Aapko kaun sa din aur samay theek rahega — subah ya shaam? {preferred_time} par slot uplabdh hai. Confirm karne par main aapko SMS se pushti bhej dungi. Agar aapko kisi khaas stylist se kaam karwana hai toh naam bata dijiye.",
+          "hindi": "बिल्कुल {customer_name} जी, मैं आपकी सैलून अपॉइंटमेंट कर देती हूँ। आपको कौन सा दिन और समय ठीक रहेगा — सुबह या शाम? {preferred_time} पर समय उपलब्ध है। पक्का करने पर मैं आपको एसएमएस से पुष्टि भेज दूँगी। अगर आपको किसी ख़ास स्टाइलिस्ट से काम करवाना है तो नाम बता दीजिए।"
+        },
+        "price-enquiry": {
+          "hinglish": "{customer_name} ji, service charges aapki zaroorat par nirbhar karta hai, isliye galat daam batana theek nahi hoga. Aap mujhe apni zaroorat bata dijiye, main sahi jaankari aur agar koi offer chal raha hai toh woh bhi bata dungi. Kya main aapke liye ek chhoti si salon appointment kar dun taaki aap khud dekh kar faisla le saken?",
+          "hindi": "{customer_name} जी, सेवा शुल्क आपकी ज़रूरत पर निर्भर करता है, इसलिए ग़लत दाम बताना ठीक नहीं होगा। आप मुझे अपनी ज़रूरत बता दीजिए, मैं सही जानकारी और अगर कोई ऑफ़र चल रहा है तो वह भी बता दूँगी। क्या मैं आपके लिए एक छोटी सी सैलून अपॉइंटमेंट कर दूँ ताकि आप ख़ुद देखकर फ़ैसला ले सकें?"
+        },
+        "follow-up": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se follow-up ke liye call kar rahi hoon — aapki pasandeeda stylist ki availability batane ke liye. Kya abhi do minute baat ho sakti hai? Agar samay theek nahi hai toh bata dijiye, main aapke suvidha ke samay par dobara call kar lungi.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से फ़ॉलो-अप के लिए कॉल कर रही हूँ — आपकी पसंदीदा स्टाइलिस्ट की उपलब्धता बताने के लिए। क्या अभी दो मिनट बात हो सकती है? अगर समय ठीक नहीं है तो बता दीजिए, मैं आपकी सुविधा के समय पर दोबारा कॉल कर लूँगी।"
+        },
+        "closing": {
+          "hinglish": "Dhanyavaad {customer_name} ji. Aapki salon appointment {preferred_time} ke liye pakki ho gayi hai, pushti SMS se mil jayegi. Koi aur sawaal ho toh isi number par call kar lijiye. {business_name} ki taraf se aapka din shubh ho!",
+          "hindi": "धन्यवाद {customer_name} जी। आपकी सैलून अपॉइंटमेंट {preferred_time} के लिए पक्की हो गई है, पुष्टि एसएमएस से मिल जाएगी। कोई और सवाल हो तो इसी नंबर पर कॉल कर लीजिए। {business_name} की तरफ़ से आपका दिन शुभ हो!"
+        }
+      }
+    },
+    {
+      "id": "real-estate",
+      "label": "Real Estate",
+      "label_hindi": "रियल एस्टेट",
+      "scripts": {
+        "greeting": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} me aapka swagat hai. Main aapki property visit me madad kar sakti hoon. Bataiye, aaj main aapke liye kya kar sakti hoon?",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} में आपका स्वागत है। मैं आपकी प्रॉपर्टी विज़िट में मदद कर सकती हूँ। बताइए, आज मैं आपके लिए क्या कर सकती हूँ?"
+        },
+        "missed-call-recovery": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se call kar rahi hoon. Aapki call humse miss ho gayi thi, uske liye maafi chahti hoon. Kya aap property visit ke baare me jaankari chahte the? Main abhi madad kar deti hoon.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से कॉल कर रही हूँ। आपकी कॉल हमसे छूट गई थी, उसके लिए माफ़ी चाहती हूँ। क्या आप प्रॉपर्टी विज़िट के बारे में जानकारी चाहते थे? मैं अभी मदद कर देती हूँ।"
+        },
+        "appointment-booking": {
+          "hinglish": "Bilkul {customer_name} ji, main aapki site visit kar deti hoon. Aapko kaun sa din aur samay theek rahega — subah ya shaam? {preferred_time} par slot uplabdh hai. Confirm karne par main aapko SMS se pushti bhej dungi. Hum one BHK, two BHK aur three BHK teeno options dikha sakte hain, aapka budget bata dijiye.",
+          "hindi": "बिल्कुल {customer_name} जी, मैं आपकी साइट विज़िट कर देती हूँ। आपको कौन सा दिन और समय ठीक रहेगा — सुबह या शाम? {preferred_time} पर समय उपलब्ध है। पक्का करने पर मैं आपको एसएमएस से पुष्टि भेज दूँगी। हम one BHK, two BHK और three BHK तीनों विकल्प दिखा सकते हैं, अपना बजट बता दीजिए।"
+        },
+        "price-enquiry": {
+          "hinglish": "{customer_name} ji, flat ki price aapki zaroorat par nirbhar karta hai, isliye galat daam batana theek nahi hoga. Aap mujhe apni zaroorat bata dijiye, main sahi jaankari aur agar koi offer chal raha hai toh woh bhi bata dungi. Kya main aapke liye ek chhoti si site visit kar dun taaki aap khud dekh kar faisla le saken?",
+          "hindi": "{customer_name} जी, फ़्लैट की कीमत आपकी ज़रूरत पर निर्भर करता है, इसलिए ग़लत दाम बताना ठीक नहीं होगा। आप मुझे अपनी ज़रूरत बता दीजिए, मैं सही जानकारी और अगर कोई ऑफ़र चल रहा है तो वह भी बता दूँगी। क्या मैं आपके लिए एक छोटी सी साइट विज़िट कर दूँ ताकि आप ख़ुद देखकर फ़ैसला ले सकें?"
+        },
+        "follow-up": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se follow-up ke liye call kar rahi hoon — one BHK ya two BHK option share karne ke liye. Kya abhi do minute baat ho sakti hai? Agar samay theek nahi hai toh bata dijiye, main aapke suvidha ke samay par dobara call kar lungi.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से फ़ॉलो-अप के लिए कॉल कर रही हूँ — one BHK या two BHK विकल्प साझा करने के लिए। क्या अभी दो मिनट बात हो सकती है? अगर समय ठीक नहीं है तो बता दीजिए, मैं आपकी सुविधा के समय पर दोबारा कॉल कर लूँगी।"
+        },
+        "closing": {
+          "hinglish": "Dhanyavaad {customer_name} ji. Aapki site visit {preferred_time} ke liye pakki ho gayi hai, pushti SMS se mil jayegi. Koi aur sawaal ho toh isi number par call kar lijiye. {business_name} ki taraf se aapka din shubh ho!",
+          "hindi": "धन्यवाद {customer_name} जी। आपकी साइट विज़िट {preferred_time} के लिए पक्की हो गई है, पुष्टि एसएमएस से मिल जाएगी। कोई और सवाल हो तो इसी नंबर पर कॉल कर लीजिए। {business_name} की तरफ़ से आपका दिन शुभ हो!"
+        }
+      }
+    },
+    {
+      "id": "coaching",
+      "label": "Coaching Institute",
+      "label_hindi": "कोचिंग संस्थान",
+      "scripts": {
+        "greeting": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} me aapka swagat hai. Main aapki admission counselling me madad kar sakti hoon. Bataiye, aaj main aapke liye kya kar sakti hoon?",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} में आपका स्वागत है। मैं आपकी प्रवेश परामर्श में मदद कर सकती हूँ। बताइए, आज मैं आपके लिए क्या कर सकती हूँ?"
+        },
+        "missed-call-recovery": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se call kar rahi hoon. Aapki call humse miss ho gayi thi, uske liye maafi chahti hoon. Kya aap admission counselling ke baare me jaankari chahte the? Main abhi madad kar deti hoon.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से कॉल कर रही हूँ। आपकी कॉल हमसे छूट गई थी, उसके लिए माफ़ी चाहती हूँ। क्या आप प्रवेश परामर्श के बारे में जानकारी चाहते थे? मैं अभी मदद कर देती हूँ।"
+        },
+        "appointment-booking": {
+          "hinglish": "Bilkul {customer_name} ji, main aapki demo class kar deti hoon. Aapko kaun sa din aur samay theek rahega — subah ya shaam? {preferred_time} par slot uplabdh hai. Confirm karne par main aapko SMS se pushti bhej dungi. Pehli demo class bilkul free hai, uske baad hi admission ka faisla lijiye.",
+          "hindi": "बिल्कुल {customer_name} जी, मैं आपकी डेमो क्लास कर देती हूँ। आपको कौन सा दिन और समय ठीक रहेगा — सुबह या शाम? {preferred_time} पर समय उपलब्ध है। पक्का करने पर मैं आपको एसएमएस से पुष्टि भेज दूँगी। पहली डेमो क्लास बिल्कुल मुफ़्त है, उसके बाद ही प्रवेश का फ़ैसला लीजिए।"
+        },
+        "price-enquiry": {
+          "hinglish": "{customer_name} ji, course fees aapki zaroorat par nirbhar karta hai, isliye galat daam batana theek nahi hoga. Aap mujhe apni zaroorat bata dijiye, main sahi jaankari aur agar koi offer chal raha hai toh woh bhi bata dungi. Kya main aapke liye ek chhoti si demo class kar dun taaki aap khud dekh kar faisla le saken?",
+          "hindi": "{customer_name} जी, कोर्स शुल्क आपकी ज़रूरत पर निर्भर करता है, इसलिए ग़लत दाम बताना ठीक नहीं होगा। आप मुझे अपनी ज़रूरत बता दीजिए, मैं सही जानकारी और अगर कोई ऑफ़र चल रहा है तो वह भी बता दूँगी। क्या मैं आपके लिए एक छोटी सी डेमो क्लास कर दूँ ताकि आप ख़ुद देखकर फ़ैसला ले सकें?"
+        },
+        "follow-up": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se follow-up ke liye call kar rahi hoon — demo class ka result aur batch timing batane ke liye. Kya abhi do minute baat ho sakti hai? Agar samay theek nahi hai toh bata dijiye, main aapke suvidha ke samay par dobara call kar lungi.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से फ़ॉलो-अप के लिए कॉल कर रही हूँ — डेमो क्लास का परिणाम और बैच समय बताने के लिए। क्या अभी दो मिनट बात हो सकती है? अगर समय ठीक नहीं है तो बता दीजिए, मैं आपकी सुविधा के समय पर दोबारा कॉल कर लूँगी।"
+        },
+        "closing": {
+          "hinglish": "Dhanyavaad {customer_name} ji. Aapki demo class {preferred_time} ke liye pakki ho gayi hai, pushti SMS se mil jayegi. Koi aur sawaal ho toh isi number par call kar lijiye. {business_name} ki taraf se aapka din shubh ho!",
+          "hindi": "धन्यवाद {customer_name} जी। आपकी डेमो क्लास {preferred_time} के लिए पक्की हो गई है, पुष्टि एसएमएस से मिल जाएगी। कोई और सवाल हो तो इसी नंबर पर कॉल कर लीजिए। {business_name} की तरफ़ से आपका दिन शुभ हो!"
+        }
+      }
+    },
+    {
+      "id": "restaurant",
+      "label": "Restaurant",
+      "label_hindi": "रेस्तरां",
+      "scripts": {
+        "greeting": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} me aapka swagat hai. Main aapki table booking me madad kar sakti hoon. Bataiye, aaj main aapke liye kya kar sakti hoon?",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} में आपका स्वागत है। मैं आपकी टेबल बुकिंग में मदद कर सकती हूँ। बताइए, आज मैं आपके लिए क्या कर सकती हूँ?"
+        },
+        "missed-call-recovery": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se call kar rahi hoon. Aapki call humse miss ho gayi thi, uske liye maafi chahti hoon. Kya aap table booking ke baare me jaankari chahte the? Main abhi madad kar deti hoon.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से कॉल कर रही हूँ। आपकी कॉल हमसे छूट गई थी, उसके लिए माफ़ी चाहती हूँ। क्या आप टेबल बुकिंग के बारे में जानकारी चाहते थे? मैं अभी मदद कर देती हूँ।"
+        },
+        "appointment-booking": {
+          "hinglish": "Bilkul {customer_name} ji, main aapki table reservation kar deti hoon. Aapko kaun sa din aur samay theek rahega — subah ya shaam? {preferred_time} par slot uplabdh hai. Confirm karne par main aapko SMS se pushti bhej dungi. Badi party ke liye hum alag se baithne ki vyavastha bhi kar dete hain.",
+          "hindi": "बिल्कुल {customer_name} जी, मैं आपकी टेबल आरक्षण कर देती हूँ। आपको कौन सा दिन और समय ठीक रहेगा — सुबह या शाम? {preferred_time} पर समय उपलब्ध है। पक्का करने पर मैं आपको एसएमएस से पुष्टि भेज दूँगी। बड़ी पार्टी के लिए हम अलग से बैठने की व्यवस्था भी कर देते हैं।"
+        },
+        "price-enquiry": {
+          "hinglish": "{customer_name} ji, menu aur thali price aapki zaroorat par nirbhar karta hai, isliye galat daam batana theek nahi hoga. Aap mujhe apni zaroorat bata dijiye, main sahi jaankari aur agar koi offer chal raha hai toh woh bhi bata dungi. Kya main aapke liye ek chhoti si table reservation kar dun taaki aap khud dekh kar faisla le saken?",
+          "hindi": "{customer_name} जी, मेन्यू और थाली की कीमत आपकी ज़रूरत पर निर्भर करता है, इसलिए ग़लत दाम बताना ठीक नहीं होगा। आप मुझे अपनी ज़रूरत बता दीजिए, मैं सही जानकारी और अगर कोई ऑफ़र चल रहा है तो वह भी बता दूँगी। क्या मैं आपके लिए एक छोटी सी टेबल आरक्षण कर दूँ ताकि आप ख़ुद देखकर फ़ैसला ले सकें?"
+        },
+        "follow-up": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se follow-up ke liye call kar rahi hoon — aapke order ya booking ki pushti ke liye. Kya abhi do minute baat ho sakti hai? Agar samay theek nahi hai toh bata dijiye, main aapke suvidha ke samay par dobara call kar lungi.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से फ़ॉलो-अप के लिए कॉल कर रही हूँ — आपके ऑर्डर या बुकिंग की पुष्टि के लिए। क्या अभी दो मिनट बात हो सकती है? अगर समय ठीक नहीं है तो बता दीजिए, मैं आपकी सुविधा के समय पर दोबारा कॉल कर लूँगी।"
+        },
+        "closing": {
+          "hinglish": "Dhanyavaad {customer_name} ji. Aapki table reservation {preferred_time} ke liye pakki ho gayi hai, pushti SMS se mil jayegi. Koi aur sawaal ho toh isi number par call kar lijiye. {business_name} ki taraf se aapka din shubh ho!",
+          "hindi": "धन्यवाद {customer_name} जी। आपकी टेबल आरक्षण {preferred_time} के लिए पक्की हो गई है, पुष्टि एसएमएस से मिल जाएगी। कोई और सवाल हो तो इसी नंबर पर कॉल कर लीजिए। {business_name} की तरफ़ से आपका दिन शुभ हो!"
+        }
+      }
+    },
+    {
+      "id": "dental",
+      "label": "Dental Clinic",
+      "label_hindi": "दंत चिकित्सालय",
+      "scripts": {
+        "greeting": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} me aapka swagat hai. Main aapki dental checkup me madad kar sakti hoon. Bataiye, aaj main aapke liye kya kar sakti hoon?",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} में आपका स्वागत है। मैं आपकी दाँतों की जाँच में मदद कर सकती हूँ। बताइए, आज मैं आपके लिए क्या कर सकती हूँ?"
+        },
+        "missed-call-recovery": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se call kar rahi hoon. Aapki call humse miss ho gayi thi, uske liye maafi chahti hoon. Kya aap dental checkup ke baare me jaankari chahte the? Main abhi madad kar deti hoon.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से कॉल कर रही हूँ। आपकी कॉल हमसे छूट गई थी, उसके लिए माफ़ी चाहती हूँ। क्या आप दाँतों की जाँच के बारे में जानकारी चाहते थे? मैं अभी मदद कर देती हूँ।"
+        },
+        "appointment-booking": {
+          "hinglish": "Bilkul {customer_name} ji, main aapki dental appointment kar deti hoon. Aapko kaun sa din aur samay theek rahega — subah ya shaam? {preferred_time} par slot uplabdh hai. Confirm karne par main aapko SMS se pushti bhej dungi. Agar daant me tez dard hai toh hum aaj hi ka slot dene ki koshish karenge.",
+          "hindi": "बिल्कुल {customer_name} जी, मैं आपकी दंत अपॉइंटमेंट कर देती हूँ। आपको कौन सा दिन और समय ठीक रहेगा — सुबह या शाम? {preferred_time} पर समय उपलब्ध है। पक्का करने पर मैं आपको एसएमएस से पुष्टि भेज दूँगी। अगर दाँत में तेज़ दर्द है तो हम आज ही का समय देने की कोशिश करेंगे।"
+        },
+        "price-enquiry": {
+          "hinglish": "{customer_name} ji, treatment charges aapki zaroorat par nirbhar karta hai, isliye galat daam batana theek nahi hoga. Aap mujhe apni zaroorat bata dijiye, main sahi jaankari aur agar koi offer chal raha hai toh woh bhi bata dungi. Kya main aapke liye ek chhoti si dental appointment kar dun taaki aap khud dekh kar faisla le saken?",
+          "hindi": "{customer_name} जी, उपचार शुल्क आपकी ज़रूरत पर निर्भर करता है, इसलिए ग़लत दाम बताना ठीक नहीं होगा। आप मुझे अपनी ज़रूरत बता दीजिए, मैं सही जानकारी और अगर कोई ऑफ़र चल रहा है तो वह भी बता दूँगी। क्या मैं आपके लिए एक छोटी सी दंत अपॉइंटमेंट कर दूँ ताकि आप ख़ुद देखकर फ़ैसला ले सकें?"
+        },
+        "follow-up": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se follow-up ke liye call kar rahi hoon — dard ya treatment ke baad ki dekhbhal batane ke liye. Kya abhi do minute baat ho sakti hai? Agar samay theek nahi hai toh bata dijiye, main aapke suvidha ke samay par dobara call kar lungi.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से फ़ॉलो-अप के लिए कॉल कर रही हूँ — दर्द या उपचार के बाद की देखभाल बताने के लिए। क्या अभी दो मिनट बात हो सकती है? अगर समय ठीक नहीं है तो बता दीजिए, मैं आपकी सुविधा के समय पर दोबारा कॉल कर लूँगी।"
+        },
+        "closing": {
+          "hinglish": "Dhanyavaad {customer_name} ji. Aapki dental appointment {preferred_time} ke liye pakki ho gayi hai, pushti SMS se mil jayegi. Koi aur sawaal ho toh isi number par call kar lijiye. {business_name} ki taraf se aapka din shubh ho!",
+          "hindi": "धन्यवाद {customer_name} जी। आपकी दंत अपॉइंटमेंट {preferred_time} के लिए पक्की हो गई है, पुष्टि एसएमएस से मिल जाएगी। कोई और सवाल हो तो इसी नंबर पर कॉल कर लीजिए। {business_name} की तरफ़ से आपका दिन शुभ हो!"
+        }
+      }
+    },
+    {
+      "id": "gym",
+      "label": "Gym",
+      "label_hindi": "जिम",
+      "scripts": {
+        "greeting": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} me aapka swagat hai. Main aapki fitness membership me madad kar sakti hoon. Bataiye, aaj main aapke liye kya kar sakti hoon?",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} में आपका स्वागत है। मैं आपकी फिटनेस सदस्यता में मदद कर सकती हूँ। बताइए, आज मैं आपके लिए क्या कर सकती हूँ?"
+        },
+        "missed-call-recovery": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se call kar rahi hoon. Aapki call humse miss ho gayi thi, uske liye maafi chahti hoon. Kya aap fitness membership ke baare me jaankari chahte the? Main abhi madad kar deti hoon.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से कॉल कर रही हूँ। आपकी कॉल हमसे छूट गई थी, उसके लिए माफ़ी चाहती हूँ। क्या आप फिटनेस सदस्यता के बारे में जानकारी चाहते थे? मैं अभी मदद कर देती हूँ।"
+        },
+        "appointment-booking": {
+          "hinglish": "Bilkul {customer_name} ji, main aapki trial session kar deti hoon. Aapko kaun sa din aur samay theek rahega — subah ya shaam? {preferred_time} par slot uplabdh hai. Confirm karne par main aapko SMS se pushti bhej dungi. Pehla trial session free hai, saath me sports shoes laaiye.",
+          "hindi": "बिल्कुल {customer_name} जी, मैं आपकी ट्रायल सत्र कर देती हूँ। आपको कौन सा दिन और समय ठीक रहेगा — सुबह या शाम? {preferred_time} पर समय उपलब्ध है। पक्का करने पर मैं आपको एसएमएस से पुष्टि भेज दूँगी। पहला ट्रायल सत्र मुफ़्त है, साथ में स्पोर्ट्स जूते लाइए।"
+        },
+        "price-enquiry": {
+          "hinglish": "{customer_name} ji, membership plans aapki zaroorat par nirbhar karta hai, isliye galat daam batana theek nahi hoga. Aap mujhe apni zaroorat bata dijiye, main sahi jaankari aur agar koi offer chal raha hai toh woh bhi bata dungi. Kya main aapke liye ek chhoti si trial session kar dun taaki aap khud dekh kar faisla le saken?",
+          "hindi": "{customer_name} जी, सदस्यता योजनाएँ आपकी ज़रूरत पर निर्भर करता है, इसलिए ग़लत दाम बताना ठीक नहीं होगा। आप मुझे अपनी ज़रूरत बता दीजिए, मैं सही जानकारी और अगर कोई ऑफ़र चल रहा है तो वह भी बता दूँगी। क्या मैं आपके लिए एक छोटी सी ट्रायल सत्र कर दूँ ताकि आप ख़ुद देखकर फ़ैसला ले सकें?"
+        },
+        "follow-up": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se follow-up ke liye call kar rahi hoon — trial ke baad aapka anubhav jaanne ke liye. Kya abhi do minute baat ho sakti hai? Agar samay theek nahi hai toh bata dijiye, main aapke suvidha ke samay par dobara call kar lungi.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से फ़ॉलो-अप के लिए कॉल कर रही हूँ — ट्रायल के बाद आपका अनुभव जानने के लिए। क्या अभी दो मिनट बात हो सकती है? अगर समय ठीक नहीं है तो बता दीजिए, मैं आपकी सुविधा के समय पर दोबारा कॉल कर लूँगी।"
+        },
+        "closing": {
+          "hinglish": "Dhanyavaad {customer_name} ji. Aapki trial session {preferred_time} ke liye pakki ho gayi hai, pushti SMS se mil jayegi. Koi aur sawaal ho toh isi number par call kar lijiye. {business_name} ki taraf se aapka din shubh ho!",
+          "hindi": "धन्यवाद {customer_name} जी। आपकी ट्रायल सत्र {preferred_time} के लिए पक्की हो गई है, पुष्टि एसएमएस से मिल जाएगी। कोई और सवाल हो तो इसी नंबर पर कॉल कर लीजिए। {business_name} की तरफ़ से आपका दिन शुभ हो!"
+        }
+      }
+    },
+    {
+      "id": "car-service",
+      "label": "Car Service",
+      "label_hindi": "कार सर्विस",
+      "scripts": {
+        "greeting": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} me aapka swagat hai. Main aapki car service booking me madad kar sakti hoon. Bataiye, aaj main aapke liye kya kar sakti hoon?",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} में आपका स्वागत है। मैं आपकी कार सर्विस बुकिंग में मदद कर सकती हूँ। बताइए, आज मैं आपके लिए क्या कर सकती हूँ?"
+        },
+        "missed-call-recovery": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se call kar rahi hoon. Aapki call humse miss ho gayi thi, uske liye maafi chahti hoon. Kya aap car service booking ke baare me jaankari chahte the? Main abhi madad kar deti hoon.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से कॉल कर रही हूँ। आपकी कॉल हमसे छूट गई थी, उसके लिए माफ़ी चाहती हूँ। क्या आप कार सर्विस बुकिंग के बारे में जानकारी चाहते थे? मैं अभी मदद कर देती हूँ।"
+        },
+        "appointment-booking": {
+          "hinglish": "Bilkul {customer_name} ji, main aapki service slot kar deti hoon. Aapko kaun sa din aur samay theek rahega — subah ya shaam? {preferred_time} par slot uplabdh hai. Confirm karne par main aapko SMS se pushti bhej dungi. Humari expert team pehle gaadi check karke estimate degi, bina aapki manzoori ke koi extra kaam nahi hoga.",
+          "hindi": "बिल्कुल {customer_name} जी, मैं आपकी सर्विस स्लॉट कर देती हूँ। आपको कौन सा दिन और समय ठीक रहेगा — सुबह या शाम? {preferred_time} पर समय उपलब्ध है। पक्का करने पर मैं आपको एसएमएस से पुष्टि भेज दूँगी। हमारी expert टीम पहले गाड़ी जाँचकर अनुमान देगी, बिना आपकी मंज़ूरी के कोई अतिरिक्त काम नहीं होगा।"
+        },
+        "price-enquiry": {
+          "hinglish": "{customer_name} ji, service estimate aapki zaroorat par nirbhar karta hai, isliye galat daam batana theek nahi hoga. Aap mujhe apni zaroorat bata dijiye, main sahi jaankari aur agar koi offer chal raha hai toh woh bhi bata dungi. Kya main aapke liye ek chhoti si service slot kar dun taaki aap khud dekh kar faisla le saken?",
+          "hindi": "{customer_name} जी, सर्विस अनुमान आपकी ज़रूरत पर निर्भर करता है, इसलिए ग़लत दाम बताना ठीक नहीं होगा। आप मुझे अपनी ज़रूरत बता दीजिए, मैं सही जानकारी और अगर कोई ऑफ़र चल रहा है तो वह भी बता दूँगी। क्या मैं आपके लिए एक छोटी सी सर्विस स्लॉट कर दूँ ताकि आप ख़ुद देखकर फ़ैसला ले सकें?"
+        },
+        "follow-up": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se follow-up ke liye call kar rahi hoon — gaadi ki delivery ka samay batane ke liye. Kya abhi do minute baat ho sakti hai? Agar samay theek nahi hai toh bata dijiye, main aapke suvidha ke samay par dobara call kar lungi.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से फ़ॉलो-अप के लिए कॉल कर रही हूँ — गाड़ी की डिलीवरी का समय बताने के लिए। क्या अभी दो मिनट बात हो सकती है? अगर समय ठीक नहीं है तो बता दीजिए, मैं आपकी सुविधा के समय पर दोबारा कॉल कर लूँगी।"
+        },
+        "closing": {
+          "hinglish": "Dhanyavaad {customer_name} ji. Aapki service slot {preferred_time} ke liye pakki ho gayi hai, pushti SMS se mil jayegi. Koi aur sawaal ho toh isi number par call kar lijiye. {business_name} ki taraf se aapka din shubh ho!",
+          "hindi": "धन्यवाद {customer_name} जी। आपकी सर्विस स्लॉट {preferred_time} के लिए पक्की हो गई है, पुष्टि एसएमएस से मिल जाएगी। कोई और सवाल हो तो इसी नंबर पर कॉल कर लीजिए। {business_name} की तरफ़ से आपका दिन शुभ हो!"
+        }
+      }
+    },
+    {
+      "id": "school",
+      "label": "School",
+      "label_hindi": "स्कूल",
+      "scripts": {
+        "greeting": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} me aapka swagat hai. Main aapki admission enquiry me madad kar sakti hoon. Bataiye, aaj main aapke liye kya kar sakti hoon?",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} में आपका स्वागत है। मैं आपकी प्रवेश पूछताछ में मदद कर सकती हूँ। बताइए, आज मैं आपके लिए क्या कर सकती हूँ?"
+        },
+        "missed-call-recovery": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se call kar rahi hoon. Aapki call humse miss ho gayi thi, uske liye maafi chahti hoon. Kya aap admission enquiry ke baare me jaankari chahte the? Main abhi madad kar deti hoon.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से कॉल कर रही हूँ। आपकी कॉल हमसे छूट गई थी, उसके लिए माफ़ी चाहती हूँ। क्या आप प्रवेश पूछताछ के बारे में जानकारी चाहते थे? मैं अभी मदद कर देती हूँ।"
+        },
+        "appointment-booking": {
+          "hinglish": "Bilkul {customer_name} ji, main aapki campus visit kar deti hoon. Aapko kaun sa din aur samay theek rahega — subah ya shaam? {preferred_time} par slot uplabdh hai. Confirm karne par main aapko SMS se pushti bhej dungi. Campus visit par aap class, lab aur khel ka maidan sab dekh sakte hain.",
+          "hindi": "बिल्कुल {customer_name} जी, मैं आपकी कैंपस विज़िट कर देती हूँ। आपको कौन सा दिन और समय ठीक रहेगा — सुबह या शाम? {preferred_time} पर समय उपलब्ध है। पक्का करने पर मैं आपको एसएमएस से पुष्टि भेज दूँगी। कैंपस विज़िट पर आप कक्षा, प्रयोगशाला और खेल का मैदान सब देख सकते हैं।"
+        },
+        "price-enquiry": {
+          "hinglish": "{customer_name} ji, school fees aapki zaroorat par nirbhar karta hai, isliye galat daam batana theek nahi hoga. Aap mujhe apni zaroorat bata dijiye, main sahi jaankari aur agar koi offer chal raha hai toh woh bhi bata dungi. Kya main aapke liye ek chhoti si campus visit kar dun taaki aap khud dekh kar faisla le saken?",
+          "hindi": "{customer_name} जी, स्कूल शुल्क आपकी ज़रूरत पर निर्भर करता है, इसलिए ग़लत दाम बताना ठीक नहीं होगा। आप मुझे अपनी ज़रूरत बता दीजिए, मैं सही जानकारी और अगर कोई ऑफ़र चल रहा है तो वह भी बता दूँगी। क्या मैं आपके लिए एक छोटी सी कैंपस विज़िट कर दूँ ताकि आप ख़ुद देखकर फ़ैसला ले सकें?"
+        },
+        "follow-up": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se follow-up ke liye call kar rahi hoon — admission form ki aakhri taareekh yaad dilane ke liye. Kya abhi do minute baat ho sakti hai? Agar samay theek nahi hai toh bata dijiye, main aapke suvidha ke samay par dobara call kar lungi.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से फ़ॉलो-अप के लिए कॉल कर रही हूँ — प्रवेश फ़ॉर्म की अंतिम तारीख़ याद दिलाने के लिए। क्या अभी दो मिनट बात हो सकती है? अगर समय ठीक नहीं है तो बता दीजिए, मैं आपकी सुविधा के समय पर दोबारा कॉल कर लूँगी।"
+        },
+        "closing": {
+          "hinglish": "Dhanyavaad {customer_name} ji. Aapki campus visit {preferred_time} ke liye pakki ho gayi hai, pushti SMS se mil jayegi. Koi aur sawaal ho toh isi number par call kar lijiye. {business_name} ki taraf se aapka din shubh ho!",
+          "hindi": "धन्यवाद {customer_name} जी। आपकी कैंपस विज़िट {preferred_time} के लिए पक्की हो गई है, पुष्टि एसएमएस से मिल जाएगी। कोई और सवाल हो तो इसी नंबर पर कॉल कर लीजिए। {business_name} की तरफ़ से आपका दिन शुभ हो!"
+        }
+      }
+    }
+  ]
+}
