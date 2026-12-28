@@ -1,0 +1,11 @@
+Pharmacy — refill reminder (follow-up)
+
+Command:
+  node bin/cli.js show pharmacy follow-up \
+    --business "City Pharmacy" --customer "Simran" --time "kal shaam 7 baje"
+
+Why this script: regular-medicine customers often run out before they
+remember to reorder. A short reminder call, with a clear option to update
+the prescription instead of silently repeating the old one, prevents a
+missed dose and a lost customer. Prescription medicines are only supplied
+against a valid prescription.

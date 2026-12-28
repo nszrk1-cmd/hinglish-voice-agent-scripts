@@ -1,6 +1,6 @@
 {
   "name": "Hinglish Voice Agent Scripts",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Ready-to-use Hindi/Hinglish AI voice-agent call scripts for Indian small businesses.",
   "placeholders": [
     "business_name",
@@ -329,6 +329,37 @@
         "closing": {
           "hinglish": "Dhanyavaad {customer_name} ji. Aapki campus visit {preferred_time} ke liye pakki ho gayi hai, pushti SMS se mil jayegi. Koi aur sawaal ho toh isi number par call kar lijiye. {business_name} ki taraf se aapka din shubh ho!",
           "hindi": "धन्यवाद {customer_name} जी। आपकी कैंपस विज़िट {preferred_time} के लिए पक्की हो गई है, पुष्टि एसएमएस से मिल जाएगी। कोई और सवाल हो तो इसी नंबर पर कॉल कर लीजिए। {business_name} की तरफ़ से आपका दिन शुभ हो!"
+        }
+      }
+    },
+    {
+      "id": "pharmacy",
+      "label": "Pharmacy",
+      "label_hindi": "फ़ार्मेसी",
+      "scripts": {
+        "greeting": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} me aapka swagat hai. Main dawai ki uplabdhata, refill aur home delivery me madad kar sakti hoon. Bataiye, aapko kaun si dawai chahiye — naam aur kitne din ki, ye bata dijiye?",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} में आपका स्वागत है। मैं दवाई की उपलब्धता, रिफ़िल और होम डिलीवरी में मदद कर सकती हूँ। बताइए, आपको कौन सी दवाई चाहिए — नाम और कितने दिन की, यह बता दीजिए?"
+        },
+        "missed-call-recovery": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se call kar rahi hoon. Aapki call humse miss ho gayi thi, uske liye maafi chahti hoon. Kya aap dawai ya refill ke baare me poochna chahte the? Main abhi stock check karke bata deti hoon.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से कॉल कर रही हूँ। आपकी कॉल हमसे छूट गई थी, उसके लिए माफ़ी चाहती हूँ। क्या आप दवाई या रिफ़िल के बारे में पूछना चाहते थे? मैं अभी स्टॉक देखकर बता देती हूँ।"
+        },
+        "appointment-booking": {
+          "hinglish": "Bilkul {customer_name} ji, main aapka refill order {preferred_time} ke liye book kar deti hoon — aap store se le sakte hain ya home delivery bhi ho jayegi. Confirm karne par main aapko SMS se pushti bhej dungi. Prescription wali dawai ke liye sahi prescription saath rakhiye, bina uske hum woh dawai nahi de sakte.",
+          "hindi": "बिल्कुल {customer_name} जी, मैं आपका रिफ़िल ऑर्डर {preferred_time} के लिए बुक कर देती हूँ — आप दुकान से ले सकते हैं या होम डिलीवरी भी हो जाएगी। पक्का करने पर मैं आपको एसएमएस से पुष्टि भेज दूँगी। प्रिस्क्रिप्शन वाली दवाई के लिए सही प्रिस्क्रिप्शन साथ रखिए, बिना उसके हम वह दवाई नहीं दे सकते।"
+        },
+        "price-enquiry": {
+          "hinglish": "{customer_name} ji, dawai ka daam brand, pack size aur kitne din ki dawai hai, is par nirbhar karta hai, isliye main pehle sahi jaankari check karke bataungi. Aap dawai ka naam aur pack bata dijiye. Ek baat saaf kar dun — main dawai ki salah nahi de sakti, uske liye doctor ya pharmacist expert se hi poochna sahi rahega.",
+          "hindi": "{customer_name} जी, दवाई का दाम ब्रांड, पैक का आकार और कितने दिन की दवाई है, इस पर निर्भर करता है, इसलिए मैं पहले सही जानकारी देखकर बताऊँगी। आप दवाई का नाम और पैक बता दीजिए। एक बात साफ़ कर दूँ — मैं दवाई की सलाह नहीं दे सकती, उसके लिए डॉक्टर या फ़ार्मासिस्ट expert से ही पूछना सही रहेगा।"
+        },
+        "follow-up": {
+          "hinglish": "Namaste {customer_name} ji, {business_name} se refill reminder ke liye call kar rahi hoon. Aapki roz wali dawai khatm hone wali hogi — kya main is baar ka refill {preferred_time} ke liye taiyaar kar dun? Agar doctor ne dawai badal di hai toh nayi prescription bata dijiye, purani wali apne aap nahi dohrayenge.",
+          "hindi": "नमस्ते {customer_name} जी, {business_name} से रिफ़िल याद दिलाने के लिए कॉल कर रही हूँ। आपकी रोज़ वाली दवाई ख़त्म होने वाली होगी — क्या मैं इस बार का रिफ़िल {preferred_time} के लिए तैयार कर दूँ? अगर डॉक्टर ने दवाई बदल दी है तो नई प्रिस्क्रिप्शन बता दीजिए, पुरानी वाली अपने आप नहीं दोहराएँगे।"
+        },
+        "closing": {
+          "hinglish": "Dhanyavaad {customer_name} ji. Aapka order {preferred_time} ke liye pakka ho gaya hai, pushti SMS se mil jayegi. Dawai lete samay naam aur expiry date ek baar khud bhi dekh lijiye. {business_name} ki taraf se aapke swasthya ki shubhkamnayein!",
+          "hindi": "धन्यवाद {customer_name} जी। आपका ऑर्डर {preferred_time} के लिए पक्का हो गया है, पुष्टि एसएमएस से मिल जाएगी। दवाई लेते समय नाम और एक्सपायरी तारीख़ एक बार ख़ुद भी देख लीजिए। {business_name} की तरफ़ से आपके स्वास्थ्य की शुभकामनाएँ!"
         }
       }
     }

@@ -48,7 +48,7 @@ Usage:
   hinglish-scripts --help
 
 Industries: clinic, hotel, salon, real-estate, coaching, restaurant,
-            dental, gym, car-service, school
+            dental, gym, car-service, school, pharmacy
 Script types: greeting, missed-call-recovery, appointment-booking,
               price-enquiry, follow-up, closing
 

@@ -67,7 +67,8 @@ test('CLI show --lang hindi hides hinglish', () => {
 test('CLI search finds missed-call scripts', () => {
   const out = run('search', 'miss ho gayi');
   assert.ok(out.includes('missed-call-recovery'));
-  assert.ok(/10 matching/.test(out));
+  const hits = Number(out.match(/(\d+) matching/)[1]);
+  assert.ok(hits >= 11, `expected >=11 missed-call scripts, got ${hits}`);
 });
 
 test('CLI export markdown and json', () => {
@@ -84,4 +85,12 @@ test('CLI unknown industry exits non-zero with guidance', () => {
     () => execFileSync('node', [CLI, 'show', 'spaceship', 'greeting'], { encoding: 'utf8', stdio: 'pipe' }),
     /Unknown industry/
   );
+});
+
+test('CLI show pharmacy refill follow-up fills placeholders', () => {
+  const out = run('show', 'pharmacy', 'follow-up',
+    '--business', 'City Pharmacy', '--customer', 'Simran', '--time', 'kal shaam 7 baje');
+  assert.ok(out.includes('Simran ji'));
+  assert.ok(out.includes('kal shaam 7 baje'));
+  assert.ok(out.includes('refill'));
 });
