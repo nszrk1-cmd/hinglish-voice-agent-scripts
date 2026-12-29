@@ -3,7 +3,7 @@ const test = require('node:test');
 const assert = require('node:assert');
 const { execFileSync } = require('child_process');
 const path = require('path');
-const { loadData, fill } = require('../bin/cli.js');
+const { loadData, fill, csvCell } = require('../bin/cli.js');
 
 const CLI = path.join(__dirname, '..', 'bin', 'cli.js');
 const run = (...args) => execFileSync('node', [CLI, ...args], { encoding: 'utf8' });
@@ -93,4 +93,23 @@ test('CLI show pharmacy refill follow-up fills placeholders', () => {
   assert.ok(out.includes('Simran ji'));
   assert.ok(out.includes('kal shaam 7 baje'));
   assert.ok(out.includes('refill'));
+});
+
+test('csvCell quotes commas, quotes and newlines (RFC 4180)', () => {
+  assert.strictEqual(csvCell('plain'), 'plain');
+  assert.strictEqual(csvCell('a,b'), '"a,b"');
+  assert.strictEqual(csvCell('say "hi"'), '"say ""hi"""');
+  assert.strictEqual(csvCell('line1\nline2'), '"line1\nline2"');
+});
+
+test('CLI export csv: header + one row per script, quoted text', () => {
+  const out = run('export', '--format', 'csv', '--industry', 'salon').trim();
+  const lines = out.split('\n');
+  assert.strictEqual(lines[0], 'industry_id,industry_label,script_type,hinglish,hindi');
+  assert.strictEqual(lines.length, 7, 'header + 6 salon scripts');
+  assert.ok(lines[1].startsWith('salon,Salon,greeting,'));
+  assert.ok(out.includes('{business_name}'), 'placeholders kept for templating');
+  const all = run('export', '--format', 'csv').trim().split('\n');
+  const data = loadData();
+  assert.strictEqual(all.length, 1 + data.industries.length * data.script_types.length);
 });

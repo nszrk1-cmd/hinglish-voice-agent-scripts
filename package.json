@@ -1,1 +1,33 @@
-{"author":"Neha Singh","bin":{"hinglish-scripts":"bin/cli.js"},"description":"Ready-to-use Hindi/Hinglish AI voice-agent call scripts for Indian small businesses, with a zero-dependency CLI.","engines":{"node":">=18"},"files":["bin","data","examples","README.md","LICENSE"],"keywords":["hinglish","hindi","voice-agent","call-scripts","india","small-business","ai-voice"],"license":"MIT","name":"hinglish-voice-agent-scripts","scripts":{"start":"node bin/cli.js --help","test":"node --test"},"version":"1.1.0"}
+{
+  "author": "Neha Singh",
+  "bin": {
+    "hinglish-scripts": "bin/cli.js"
+  },
+  "description": "Ready-to-use Hindi/Hinglish AI voice-agent call scripts for Indian small businesses, with a zero-dependency CLI.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "data",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "hinglish",
+    "hindi",
+    "voice-agent",
+    "call-scripts",
+    "india",
+    "small-business",
+    "ai-voice"
+  ],
+  "license": "MIT",
+  "name": "hinglish-voice-agent-scripts",
+  "scripts": {
+    "start": "node bin/cli.js --help",
+    "test": "node --test"
+  },
+  "version": "1.2.0"
+}

@@ -29,6 +29,12 @@ function parseFlags(args) {
   return { flags, positional };
 }
 
+// RFC 4180-style CSV cell: quote when needed, double internal quotes.
+function csvCell(value) {
+  const s = String(value);
+  return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+}
+
 function varsFromFlags(flags) {
   const vars = {};
   if (flags.business) vars.business_name = flags.business;
@@ -44,7 +50,7 @@ Usage:
   hinglish-scripts show <industry> <script-type> [--lang hinglish|hindi|both]
                      [--business "Name"] [--customer "Name"] [--time "kal subah 11 baje"]
   hinglish-scripts search <keyword>
-  hinglish-scripts export [--format markdown|json] [--industry <id>] [--out <file>]
+  hinglish-scripts export [--format markdown|json|csv] [--industry <id>] [--out <file>]
   hinglish-scripts --help
 
 Industries: clinic, hotel, salon, real-estate, coaching, restaurant,
@@ -58,6 +64,7 @@ Examples:
   hinglish-scripts show hotel greeting --lang hindi
   hinglish-scripts search "miss ho gayi"
   hinglish-scripts export --format markdown --industry salon --out salon-scripts.md
+  hinglish-scripts export --format csv --out scripts.csv   # spreadsheet / CRM import
 `;
 
 function findIndustry(data, id) {
@@ -141,8 +148,18 @@ function main(argv) {
         }
       }
       output = lines.join('\n');
+    } else if (format === 'csv') {
+      // One row per script; placeholders stay as-is for templating in a
+      // spreadsheet or CRM. Opens cleanly in Excel / Google Sheets.
+      const rows = [['industry_id', 'industry_label', 'script_type', 'hinglish', 'hindi']];
+      for (const ind of industries) {
+        for (const [type, script] of Object.entries(ind.scripts)) {
+          rows.push([ind.id, ind.label, type, script.hinglish, script.hindi]);
+        }
+      }
+      output = rows.map((r) => r.map(csvCell).join(',')).join('\n');
     } else {
-      console.error(`Unknown format "${format}". Use markdown or json.`);
+      console.error(`Unknown format "${format}". Use markdown, json or csv.`);
       return 1;
     }
     if (flags.out) {
@@ -162,4 +179,4 @@ if (require.main === module) {
   process.exit(main(process.argv.slice(2)));
 }
 
-module.exports = { loadData, fill, main };
+module.exports = { loadData, fill, csvCell, main };
