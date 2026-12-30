@@ -1,0 +1,15 @@
+Salon — feedback / review request (feedback-request)
+
+Command:
+  node bin/cli.js show salon feedback-request \
+    --business "Glow Salon" --customer "Priya"
+
+Why this script: most small businesses ask for a review only when a
+customer is already unhappy. A short, honest feedback call right after
+the service does two things — it surfaces problems while they can still
+be fixed ("koi dikkat ho toh bataiye"), and it earns genuine reviews
+from happy customers without pressuring anyone. Every industry in
+data/scripts.json has its own version: clinic and dental check on
+recovery first, real-estate asks about the flat visit, pharmacy checks
+the medicine was understood. Never offer payment or discounts in
+exchange for a positive review.

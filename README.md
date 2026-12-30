@@ -19,12 +19,13 @@ starting set of scripts in the language customers actually use.
 
 ## What's inside
 
-11 industries × 6 script types = 66 scripts, each in Hinglish + Hindi:
+11 industries × 7 script types = 77 scripts, each in Hinglish + Hindi:
 
 - **Industries:** clinic, hotel, salon, real-estate, coaching, restaurant,
   dental, gym, car-service, school, pharmacy
 - **Script types:** `greeting`, `missed-call-recovery`,
-  `appointment-booking`, `price-enquiry`, `follow-up`, `closing`
+  `appointment-booking`, `price-enquiry`, `follow-up`, `feedback-request`,
+  `closing`
 - **Placeholders:** `{business_name}`, `{customer_name}`, `{preferred_time}`
 
 Language notes baked into the scripts: Punjabi greeting is written
@@ -60,6 +61,9 @@ node bin/cli.js show clinic appointment-booking \
 
 # Hindi only
 node bin/cli.js show hotel greeting --lang hindi
+
+# Ask for honest feedback / a review after the service
+node bin/cli.js show salon feedback-request --business "Glow Salon" --customer "Priya"
 
 # Search across all scripts
 node bin/cli.js search "miss ho gayi"

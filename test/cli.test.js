@@ -106,10 +106,20 @@ test('CLI export csv: header + one row per script, quoted text', () => {
   const out = run('export', '--format', 'csv', '--industry', 'salon').trim();
   const lines = out.split('\n');
   assert.strictEqual(lines[0], 'industry_id,industry_label,script_type,hinglish,hindi');
-  assert.strictEqual(lines.length, 7, 'header + 6 salon scripts');
+  assert.strictEqual(lines.length, 1 + loadData().script_types.length, 'header + one row per salon script');
   assert.ok(lines[1].startsWith('salon,Salon,greeting,'));
   assert.ok(out.includes('{business_name}'), 'placeholders kept for templating');
   const all = run('export', '--format', 'csv').trim().split('\n');
   const data = loadData();
   assert.strictEqual(all.length, 1 + data.industries.length * data.script_types.length);
+});
+
+test('CLI show feedback-request exists for every industry', () => {
+  const data = loadData();
+  assert.ok(data.script_types.includes('feedback-request'));
+  for (const ind of data.industries) {
+    const out = run('show', ind.id, 'feedback-request', '--business', 'Test Business', '--customer', 'Priya');
+    assert.ok(out.includes('Priya ji'), `${ind.id} feedback-request fills customer`);
+    assert.ok(!out.includes('{customer_name}'));
+  }
 });

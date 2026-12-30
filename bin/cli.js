@@ -56,7 +56,7 @@ Usage:
 Industries: clinic, hotel, salon, real-estate, coaching, restaurant,
             dental, gym, car-service, school, pharmacy
 Script types: greeting, missed-call-recovery, appointment-booking,
-              price-enquiry, follow-up, closing
+              price-enquiry, follow-up, feedback-request, closing
 
 Examples:
   hinglish-scripts list
@@ -65,6 +65,7 @@ Examples:
   hinglish-scripts search "miss ho gayi"
   hinglish-scripts export --format markdown --industry salon --out salon-scripts.md
   hinglish-scripts export --format csv --out scripts.csv   # spreadsheet / CRM import
+  hinglish-scripts show salon feedback-request --business "Glow Salon" --customer "Priya"
 `;
 
 function findIndustry(data, id) {
