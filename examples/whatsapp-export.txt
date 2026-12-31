@@ -1,0 +1,27 @@
+*Salon — greeting*
+Hinglish: Namaste Priya ji, Glow Salon me aapka swagat hai. Main aapki haircut aur grooming service me madad kar sakti hoon. Bataiye, aaj main aapke liye kya kar sakti hoon?
+Hindi: नमस्ते Priya जी, Glow Salon में आपका स्वागत है। मैं आपकी बाल कटाई और ग्रूमिंग सेवा में मदद कर सकती हूँ। बताइए, आज मैं आपके लिए क्या कर सकती हूँ?
+
+*Salon — missed-call-recovery*
+Hinglish: Namaste Priya ji, Glow Salon se call kar rahi hoon. Aapki call humse miss ho gayi thi, uske liye maafi chahti hoon. Kya aap haircut aur grooming service ke baare me jaankari chahte the? Main abhi madad kar deti hoon.
+Hindi: नमस्ते Priya जी, Glow Salon से कॉल कर रही हूँ। आपकी कॉल हमसे छूट गई थी, उसके लिए माफ़ी चाहती हूँ। क्या आप बाल कटाई और ग्रूमिंग सेवा के बारे में जानकारी चाहते थे? मैं अभी मदद कर देती हूँ।
+
+*Salon — appointment-booking*
+Hinglish: Bilkul Priya ji, main aapki salon appointment kar deti hoon. Aapko kaun sa din aur samay theek rahega — subah ya shaam? kal shaam 5 baje par slot uplabdh hai. Confirm karne par main aapko SMS se pushti bhej dungi. Agar aapko kisi khaas stylist se kaam karwana hai toh naam bata dijiye.
+Hindi: बिल्कुल Priya जी, मैं आपकी सैलून अपॉइंटमेंट कर देती हूँ। आपको कौन सा दिन और समय ठीक रहेगा — सुबह या शाम? kal shaam 5 baje पर समय उपलब्ध है। पक्का करने पर मैं आपको एसएमएस से पुष्टि भेज दूँगी। अगर आपको किसी ख़ास स्टाइलिस्ट से काम करवाना है तो नाम बता दीजिए।
+
+*Salon — price-enquiry*
+Hinglish: Priya ji, service charges aapki zaroorat par nirbhar karta hai, isliye galat daam batana theek nahi hoga. Aap mujhe apni zaroorat bata dijiye, main sahi jaankari aur agar koi offer chal raha hai toh woh bhi bata dungi. Kya main aapke liye ek chhoti si salon appointment kar dun taaki aap khud dekh kar faisla le saken?
+Hindi: Priya जी, सेवा शुल्क आपकी ज़रूरत पर निर्भर करता है, इसलिए ग़लत दाम बताना ठीक नहीं होगा। आप मुझे अपनी ज़रूरत बता दीजिए, मैं सही जानकारी और अगर कोई ऑफ़र चल रहा है तो वह भी बता दूँगी। क्या मैं आपके लिए एक छोटी सी सैलून अपॉइंटमेंट कर दूँ ताकि आप ख़ुद देखकर फ़ैसला ले सकें?
+
+*Salon — follow-up*
+Hinglish: Namaste Priya ji, Glow Salon se follow-up ke liye call kar rahi hoon — aapki pasandeeda stylist ki availability batane ke liye. Kya abhi do minute baat ho sakti hai? Agar samay theek nahi hai toh bata dijiye, main aapke suvidha ke samay par dobara call kar lungi.
+Hindi: नमस्ते Priya जी, Glow Salon से फ़ॉलो-अप के लिए कॉल कर रही हूँ — आपकी पसंदीदा स्टाइलिस्ट की उपलब्धता बताने के लिए। क्या अभी दो मिनट बात हो सकती है? अगर समय ठीक नहीं है तो बता दीजिए, मैं आपकी सुविधा के समय पर दोबारा कॉल कर लूँगी।
+
+*Salon — feedback-request*
+Hinglish: Namaste Priya ji, Glow Salon se bol rahi hoon. Kal ki service ke baad aapka look kaisa laga? Baalon ya skin me koi dikkat ho toh bataiye, hum expert stylist se salaah karwa denge. Khush hain toh ek chhota review likh dijiye — naye customers ko sahi jagah chunne me madad milegi.
+Hindi: नमस्ते Priya जी, Glow Salon से बोल रही हूँ। कल की सर्विस के बाद आपका look कैसा लगा? बालों या स्किन में कोई दिक्कत हो तो बताइए, हम expert स्टाइलिस्ट से सलाह करवा देंगे। खुश हैं तो एक छोटा रिव्यू लिख दीजिए — नए ग्राहकों को सही जगह चुनने में मदद मिलेगी।
+
+*Salon — closing*
+Hinglish: Dhanyavaad Priya ji. Aapki salon appointment kal shaam 5 baje ke liye pakki ho gayi hai, pushti SMS se mil jayegi. Koi aur sawaal ho toh isi number par call kar lijiye. Glow Salon ki taraf se aapka din shubh ho!
+Hindi: धन्यवाद Priya जी। आपकी सैलून अपॉइंटमेंट kal shaam 5 baje के लिए पक्की हो गई है, पुष्टि एसएमएस से मिल जाएगी। कोई और सवाल हो तो इसी नंबर पर कॉल कर लीजिए। Glow Salon की तरफ़ से आपका दिन शुभ हो!

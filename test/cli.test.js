@@ -123,3 +123,23 @@ test('CLI show feedback-request exists for every industry', () => {
     assert.ok(!out.includes('{customer_name}'));
   }
 });
+
+test('CLI export whatsapp: bold headings, placeholders filled, both languages', () => {
+  const out = run('export', '--format', 'whatsapp', '--industry', 'salon',
+    '--business', 'Glow Salon', '--customer', 'Priya', '--time', 'kal shaam 5 baje');
+  assert.ok(out.includes('*Salon — greeting*'), 'WhatsApp *bold* heading');
+  assert.ok(out.includes('*Salon — feedback-request*'));
+  assert.ok(out.includes('Priya ji'), 'customer placeholder filled');
+  assert.ok(!out.includes('{customer_name}'), 'no unfilled customer placeholder');
+  assert.ok(!out.includes('{business_name}'), 'no unfilled business placeholder');
+  assert.ok(/[\u0900-\u097F]/.test(out), 'Hindi Devanagari present');
+  const blocks = out.trim().split('\n\n');
+  assert.strictEqual(blocks.length, loadData().script_types.length, 'one block per salon script');
+});
+
+test('CLI export whatsapp without flags keeps placeholders for manual editing', () => {
+  const out = run('export', '--format', 'whatsapp', '--industry', 'clinic');
+  assert.ok(out.includes('{business_name}'));
+  assert.ok(out.includes('*Clinic — missed-call-recovery*'));
+  assert.ok(out.includes('miss ho gayi'));
+});

@@ -68,13 +68,19 @@ node bin/cli.js show salon feedback-request --business "Glow Salon" --customer "
 # Search across all scripts
 node bin/cli.js search "miss ho gayi"
 
-# Export everything (or one industry) as Markdown, JSON or CSV
+# Export everything (or one industry) as Markdown, JSON, CSV or WhatsApp text
 node bin/cli.js export --format markdown --out scripts.md
 node bin/cli.js export --format json --industry salon
 # CSV: one row per script (industry_id, industry_label, script_type,
 # hinglish, hindi) — opens in Excel / Google Sheets, imports into a CRM.
 # Placeholders stay as-is so you can template them in the sheet.
 node bin/cli.js export --format csv --out scripts.csv
+# WhatsApp: paste-ready text with *bold* headings, one block per script.
+# --business/--customer/--time fill the placeholders so it can be sent
+# as-is; without them placeholders stay for manual editing.
+# See examples/whatsapp-export.txt for sample output.
+node bin/cli.js export --format whatsapp --industry salon \
+  --business "Glow Salon" --customer "Priya" --time "kal shaam 5 baje"
 ```
 
 Example output:

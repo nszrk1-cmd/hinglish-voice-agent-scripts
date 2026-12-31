@@ -50,7 +50,8 @@ Usage:
   hinglish-scripts show <industry> <script-type> [--lang hinglish|hindi|both]
                      [--business "Name"] [--customer "Name"] [--time "kal subah 11 baje"]
   hinglish-scripts search <keyword>
-  hinglish-scripts export [--format markdown|json|csv] [--industry <id>] [--out <file>]
+  hinglish-scripts export [--format markdown|json|csv|whatsapp] [--industry <id>] [--out <file>]
+                     [--business "Name"] [--customer "Name"] [--time "..."]  (whatsapp format fills these)
   hinglish-scripts --help
 
 Industries: clinic, hotel, salon, real-estate, coaching, restaurant,
@@ -65,6 +66,8 @@ Examples:
   hinglish-scripts search "miss ho gayi"
   hinglish-scripts export --format markdown --industry salon --out salon-scripts.md
   hinglish-scripts export --format csv --out scripts.csv   # spreadsheet / CRM import
+  hinglish-scripts export --format whatsapp --industry salon --business "Glow Salon" --customer "Priya"
+                     # paste-ready WhatsApp text (*bold* headings, placeholders filled)
   hinglish-scripts show salon feedback-request --business "Glow Salon" --customer "Priya"
 `;
 
@@ -159,8 +162,25 @@ function main(argv) {
         }
       }
       output = rows.map((r) => r.map(csvCell).join(',')).join('\n');
+    } else if (format === 'whatsapp') {
+      // Paste-ready WhatsApp text: *bold* headings (WhatsApp markup),
+      // one block per script. --business/--customer/--time fill the
+      // placeholders so the text can be sent as-is; without them the
+      // placeholders stay for manual editing.
+      const vars = varsFromFlags(flags);
+      const blocks = [];
+      for (const ind of industries) {
+        for (const [type, script] of Object.entries(ind.scripts)) {
+          blocks.push(
+            `*${ind.label} — ${type}*\n` +
+            `Hinglish: ${fill(script.hinglish, vars)}\n` +
+            `Hindi: ${fill(script.hindi, vars)}`
+          );
+        }
+      }
+      output = blocks.join('\n\n');
     } else {
-      console.error(`Unknown format "${format}". Use markdown, json or csv.`);
+      console.error(`Unknown format "${format}". Use markdown, json, csv or whatsapp.`);
       return 1;
     }
     if (flags.out) {
