@@ -115,6 +115,10 @@ VaaniStudio. It is a script dataset and CLI — it does not place calls by
 itself. Contributions of new industries and better phrasing are welcome; see
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) — latest is v1.4.0 (WhatsApp export).
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Use it in commercial products freely.
