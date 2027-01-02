@@ -1,0 +1,11 @@
+Pet Care — vaccination reminder (follow-up)
+
+Command:
+  node bin/cli.js show pet-care follow-up \
+    --business "Happy Paws" --customer "Simran" --time "kal subah 10 baje"
+
+Why this script: pet parents often miss vaccination and grooming dates
+because the reminder lives on a paper card. A short Hinglish reminder
+call books the slot before the due date passes. If the pet looks unwell,
+the script says to see a vet expert instead of self-medicating — the
+agent never gives medical advice.

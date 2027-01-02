@@ -143,3 +143,12 @@ test('CLI export whatsapp without flags keeps placeholders for manual editing', 
   assert.ok(out.includes('*Clinic — missed-call-recovery*'));
   assert.ok(out.includes('miss ho gayi'));
 });
+
+test('CLI show pet-care follow-up fills placeholders', () => {
+  const out = run('show', 'pet-care', 'follow-up',
+    '--business', 'Happy Paws', '--customer', 'Simran', '--time', 'kal subah 10 baje');
+  assert.ok(out.includes('Simran ji'));
+  assert.ok(out.includes('kal subah 10 baje'));
+  assert.ok(out.includes('vaccination'));
+  assert.ok(out.includes('vet expert'));
+});

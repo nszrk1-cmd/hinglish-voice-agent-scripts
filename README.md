@@ -4,7 +4,7 @@ Ready-to-use Hindi/Hinglish AI voice-agent call scripts for Indian small
 businesses — with a small zero-dependency Node.js CLI to list, search, fill
 and export them.
 
-**Hinglish me:** Clinic, hotel, salon, real estate, pharmacy jaise 11 business ke liye
+**Hinglish me:** Clinic, hotel, salon, real estate, pharmacy, pet care jaise 12 business ke liye
 ready call scripts — greeting se lekar missed-call recovery aur appointment
 booking tak. Har script Hinglish (Roman) aur Hindi (Devanagari) dono me hai.
 Apne business ka naam daalo, script taiyaar.
@@ -19,10 +19,10 @@ starting set of scripts in the language customers actually use.
 
 ## What's inside
 
-11 industries × 7 script types = 77 scripts, each in Hinglish + Hindi:
+12 industries × 7 script types = 84 scripts, each in Hinglish + Hindi:
 
 - **Industries:** clinic, hotel, salon, real-estate, coaching, restaurant,
-  dental, gym, car-service, school, pharmacy
+  dental, gym, car-service, school, pharmacy, pet-care
 - **Script types:** `greeting`, `missed-call-recovery`,
   `appointment-booking`, `price-enquiry`, `follow-up`, `feedback-request`,
   `closing`
@@ -117,7 +117,7 @@ itself. Contributions of new industries and better phrasing are welcome; see
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md) — latest is v1.4.0 (WhatsApp export).
+See [CHANGELOG.md](CHANGELOG.md) — latest is v1.5.0 (pet-care industry).
 
 ## License
 

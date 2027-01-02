@@ -4,6 +4,17 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.5.0] - 2027-01-02
+
+### Added
+
+- Pet-care industry: 7 Hinglish + Hindi scripts (grooming, boarding,
+  vaccination reminder) with vet-safe wording — no self-medication
+  advice, see a vet expert instead — plus
+  `examples/pet-care-vaccination-reminder.txt` and 1 new test
+  (17 total, all passing).
+- Total is now 12 industries x 7 script types = 84 scripts.
+
 ## [1.4.0] - 2026-12-31
 
 ### Added
